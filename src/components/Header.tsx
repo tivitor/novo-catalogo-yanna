@@ -10,9 +10,11 @@ const Header = () => {
           <img 
             src={logoEstrelas} 
             alt="Estrelas Moda Feminina" 
-            className="h-16 md:h-20 lg:h-24 w-auto object-contain relative z-10"
+            className="h-20 md:h-28 lg:h-32 w-auto object-contain mx-auto relative z-10 rounded-lg shadow-lg border border-[#a87a8a]"
             style={{
-              filter: 'drop-shadow(0 2px 8px rgba(0,0,0,0.15))',
+              filter: 'drop-shadow(0 4px 16px rgba(168, 122, 138, 0.25))',
+              background: 'rgba(255,255,255,0.7)',
+              padding: '8px',
             }}
           />
         </Link>
