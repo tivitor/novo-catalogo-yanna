@@ -246,11 +246,11 @@ dialog[open]{animation:in .35s cubic-bezier(.2,.8,.2,1)}
 
 <dialog id="dlg" aria-label="Detalhes da peça" tabindex="-1"></dialog>
 
-<script src="pecas.js"></script>
+<script src="/pecas.js"></script>
 <script>
 {
   const FONE = '553832515513';
-  const P = window.PECAS || [];
+  const P = (window.PECAS || []).map(p => ({ ...p, foto: p.foto.startsWith('/') ? p.foto : '/' + p.foto }));
   const $ = id => document.getElementById(id);
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const brl = n => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
