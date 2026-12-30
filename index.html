@@ -1,28 +1,387 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Estrelas Moda Feminina | Catálogo Bocaiuva</title>
-    <meta name="description" content="Catálogo online da loja Estrelas Moda Feminina. Peças selecionadas com atendimento via WhatsApp." />
-    <meta name="author" content="Estrelas Moda Feminina" />
-    <meta name="keywords" content="moda feminina, roupas femininas, Bocaiuva, MG, Lore, Razzo, Bfly, Mirasul, Lunna" />
-    <meta name="theme-color" content="#F6C1CC" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Estrelas Moda Feminina | Catálogo Bocaiuva</title>
+<meta name="description" content="Catálogo online da Estrelas Moda Feminina, em Bocaiuva, MG. Vestidos e conjuntos de Lore, Dress To, Lança Perfume, Manie, Bfly e mais, com atendimento pelo WhatsApp.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Estrelas Moda Feminina | Catálogo Bocaiuva">
+<meta property="og:description" content="Vestidos e conjuntos de Lore, Dress To, Lança Perfume, Manie e mais. Atendimento pelo WhatsApp.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23a8495a' d='M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400;1,6..96,500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#fff;--blush:#f4dde1;--mist:#fbf1f2;--ink:#2b1f22;--mute:#7b676b;--rose:#a8495a;--line:#eadcdf;--serif:"Bodoni Moda",Didot,"Times New Roman",serif;--sans:"Instrument Sans",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans);color-scheme:light;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
 
-    <meta property="og:title" content="Estrelas Moda Feminina | Catálogo Bocaiuva" />
-    <meta property="og:description" content="Catálogo online da loja Estrelas Moda Feminina. Peças selecionadas com atendimento via WhatsApp." />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="pt_BR" />
+.top{background:var(--mist);font-size:13px;color:var(--mute);text-align:center;padding:8px 16px}
+.top a{text-decoration:none;color:var(--ink)}
 
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Estrelas Moda Feminina" />
-    <meta name="twitter:description" content="Catálogo online - Peças selecionadas com atendimento via WhatsApp." />
-    
-    <link rel="canonical" href="https://estrelasmodafeminina.com.br" />
-  </head>
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:24px;min-height:68px}
+.logo{display:flex;align-items:baseline;gap:6px;text-decoration:none;margin-right:auto}
+.logo b{font:italic 500 30px/1 var(--serif);letter-spacing:-.01em}
+.logo svg{width:11px;height:11px;fill:var(--rose);transform:translateY(-14px)}
+.logo span{font-size:13px;color:var(--mute)}
+nav{display:flex;gap:22px;font-size:15px}
+nav a{text-decoration:none;padding:6px 0}
+nav a:hover{color:var(--rose)}
+.wa{display:inline-flex;align-items:center;gap:8px;text-decoration:none;border:1px solid var(--ink);border-radius:999px;padding:9px 18px;font-size:14px;font-weight:500;white-space:nowrap;transition:background .2s,color .2s}
+.wa:hover{background:var(--ink);color:#fff}
+.wa svg,.btn svg,.float svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linejoin:round}
+@media(max-width:820px){nav{display:none}.logo span{display:none}}
 
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);min-height:min(78vh,760px)}
+.hero .txt{background:var(--blush);padding:clamp(36px,6vw,84px) clamp(20px,5vw,72px);display:flex;flex-direction:column;justify-content:center}
+.kicker{font-size:14px;color:var(--rose);margin:0 0 18px}
+h1{font:400 clamp(38px,5.4vw,66px)/1.04 var(--serif);letter-spacing:-.02em;margin:0 0 22px}
+h1 em{font-style:italic}
+.lead{font-size:17px;max-width:38ch;margin:0 0 30px;color:#4a3a3e}
+.ctas{display:flex;flex-wrap:wrap;gap:12px 22px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;border:0;border-radius:999px;padding:15px 28px;min-height:50px;font-weight:500;font-size:15px;cursor:pointer;transition:background .2s}
+.btn:hover{background:var(--rose)}
+.link{font-size:15px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px}
+.figs{display:flex;gap:clamp(22px,4vw,44px);margin-top:44px;padding-top:24px;border-top:1px solid rgba(43,31,34,.15)}
+.figs b{display:block;font:400 clamp(30px,3.6vw,42px)/1 var(--serif)}
+.figs span{font-size:13px;color:var(--mute)}
+
+.collage{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:10px;padding:10px;background:var(--paper)}
+.collage a{position:relative;overflow:hidden;background:var(--mist);text-decoration:none}
+.collage a:first-child{grid-row:span 2}
+.collage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.collage a:hover img{transform:scale(1.04)}
+.collage figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.94);padding:8px 12px;font-size:13px;line-height:1.35}
+.collage figcaption i{font:italic 15px var(--serif);display:block}
+@media(max-width:820px){.hero{grid-template-columns:1fr;min-height:0}.collage{order:-1;height:min(104vw,560px)}}
+
+.shop{padding:clamp(56px,8vw,100px) 0 40px}
+.head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:26px}
+h2{font:400 clamp(32px,4.4vw,50px)/1.05 var(--serif);letter-spacing:-.015em;margin:0}
+h2 em{font-style:italic}
+.count{color:var(--mute);font-size:14px;margin:0}
+.cats{display:flex;gap:26px;overflow-x:auto;scrollbar-width:none;border-bottom:1px solid var(--line);margin-bottom:18px}
+.cats::-webkit-scrollbar,.brands::-webkit-scrollbar{display:none}
+.cats button{flex:none;background:none;border:0;border-bottom:2px solid transparent;padding:10px 0 12px;font-size:15px;color:var(--mute);cursor:pointer;margin-bottom:-1px}
+.cats button[aria-pressed=true]{color:var(--ink);border-color:var(--ink)}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:32px}
+.brands{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;flex:1 1 420px;padding:2px 28px 2px 2px;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 40px),transparent)}
+.brands button{flex:none;border:1px solid var(--line);background:var(--paper);border-radius:999px;padding:8px 15px;min-height:40px;font-size:14px;cursor:pointer;transition:border-color .2s,background .2s}
+.brands button:hover{border-color:var(--ink)}
+.brands button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.brands small{color:inherit;opacity:.55;margin-left:4px;font-size:12px}
+.search{position:relative;flex:0 1 240px}
+.search input{width:100%;border:1px solid var(--line);border-radius:999px;padding:9px 16px 9px 38px;min-height:42px;font-size:16px;background:var(--paper)}
+.search svg{position:absolute;left:14px;top:50%;width:16px;height:16px;transform:translateY(-50%);fill:none;stroke:var(--mute);stroke-width:1.8}
+select{border:1px solid var(--line);border-radius:999px;padding:9px 34px 9px 16px;min-height:42px;font-size:15px;background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232b1f22' stroke-width='1.4'/%3E%3C/svg%3E") no-repeat right 14px center/11px;appearance:none;-webkit-appearance:none;cursor:pointer}
+@media(max-width:640px){.search{flex:1 1 calc(100% - 150px)}select{flex:0 0 138px}.brands{flex-basis:100%;order:3}}
+
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 20px}
+@media(max-width:1020px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 12px}}
+.card{display:block;text-decoration:none;cursor:pointer}
+.ph{position:relative;aspect-ratio:3/4;overflow:hidden;background:var(--mist)}
+.ph img{width:100%;height:100%;object-fit:cover;object-position:50% 28%;opacity:0;transition:opacity .6s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.ph img.on{opacity:1}
+.card:hover .ph img{transform:scale(1.045)}
+.tag{position:absolute;left:10px;top:10px;background:rgba(255,255,255,.95);font-size:12px;padding:4px 10px;border-radius:999px}
+.meta{padding-top:12px}
+.meta .br{font-size:13px;color:var(--mute)}
+.meta h3{font:400 clamp(17px,1.7vw,20px)/1.2 var(--serif);margin:2px 0 6px}
+.meta .pr{font-weight:600;font-size:15px}
+.meta .sz{font-size:12px;color:var(--mute);margin-left:8px;font-weight:400}
+.empty{grid-column:1/-1;text-align:center;padding:60px 0;color:var(--mute)}
+.empty b{display:block;font:italic 400 26px var(--serif);color:var(--ink);margin-bottom:6px}
+
+.how{background:var(--blush);padding:clamp(56px,8vw,96px) 0;margin-top:60px}
+.how .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:40px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
+.steps div{border-top:1px solid rgba(43,31,34,.25);padding-top:18px}
+.steps b{font:italic 400 24px/1.2 var(--serif);display:block;margin-bottom:8px}
+.steps p{margin:0;font-size:15px;color:#4a3a3e}
+@media(max-width:820px){.how .wrap,.steps{grid-template-columns:1fr}.steps{gap:22px}}
+
+footer{background:var(--ink);color:#f3e7e9;padding:60px 0 34px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:36px}
+footer .logo b{color:#fff;font-size:38px}
+footer p{margin:6px 0;font-size:15px;color:#cdbcc0}
+footer h4{font:400 13px var(--sans);color:#a99498;margin:0 0 10px}
+footer a{text-decoration:none;color:#fff}
+footer a:hover{text-decoration:underline}
+.copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:10px;font-size:13px;color:#a99498}
+@media(max-width:720px){footer .wrap{grid-template-columns:1fr}}
+
+.float{position:fixed;right:16px;bottom:16px;z-index:30;display:none;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;border-radius:999px;padding:13px 18px;font-size:14px;font-weight:500;box-shadow:0 10px 30px rgba(43,31,34,.3)}
+@media(max-width:820px){.float{display:inline-flex;opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .3s,transform .3s}.float.show{opacity:1;transform:none;pointer-events:auto}}
+
+dialog{outline:0;border:0;padding:0;margin:auto;width:min(1000px,calc(100% - 40px));max-height:calc(100dvh - 40px);background:var(--paper);color:var(--ink);overflow:auto;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(43,31,34,.55);backdrop-filter:blur(3px)}
+dialog[open]{animation:in .35s cubic-bezier(.2,.8,.2,1)}
+@keyframes in{from{opacity:0;transform:translateY(16px)}}
+.sheet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.sheet .pic{background:var(--mist);position:relative}
+.sheet .pic img{width:100%;height:100%;max-height:calc(100dvh - 40px);object-fit:cover;object-position:50% 25%}
+.info{padding:clamp(26px,4vw,48px);display:flex;flex-direction:column}
+.x{position:absolute;right:14px;top:14px;z-index:2;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.95);cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.x svg{width:18px;height:18px;stroke:var(--ink);stroke-width:1.6}
+.info .br{font-size:14px;color:var(--rose);margin:0}
+.info h3{font:400 clamp(30px,3.6vw,42px)/1.08 var(--serif);letter-spacing:-.015em;margin:6px 0 10px}
+.info .pr{font-size:22px;font-weight:500;margin:0 0 18px}
+.info .ds{margin:0 0 18px;color:#4a3a3e}
+.info ul{margin:0 0 22px;padding:0;list-style:none;font-size:15px}
+.info li{padding:10px 0;border-top:1px solid var(--line)}
+.info li:last-child{border-bottom:1px solid var(--line)}
+.lbl{font-size:14px;color:var(--mute);margin:0 0 10px}
+.sizes{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:26px}
+.sizes button{min-width:52px;min-height:46px;padding:0 14px;border:1px solid var(--line);background:var(--paper);border-radius:4px;cursor:pointer;font-size:15px}
+.sizes button[aria-pressed=true]{border-color:var(--ink);box-shadow:inset 0 0 0 1px var(--ink)}
+.info .btn{width:100%}
+.note{font-size:13px;color:var(--mute);text-align:center;margin:12px 0 0}
+.share{background:none;border:0;padding:12px 0 0;font-size:14px;text-decoration:underline;text-underline-offset:4px;cursor:pointer;align-self:center;color:var(--mute)}
+.more{margin-top:auto;padding-top:28px}
+.more .row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.more a{display:block;aspect-ratio:3/4;overflow:hidden;background:var(--mist)}
+.more img{width:100%;height:100%;object-fit:cover;object-position:50% 25%}
+@media(max-width:760px){
+  dialog{width:100%;max-width:100%;max-height:100dvh;height:100dvh;margin:0}
+  .sheet{grid-template-columns:1fr}
+  .sheet .pic img{height:auto;aspect-ratio:3/4;max-height:72dvh}
+  .info{padding:24px 20px 40px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="top">Atendimento pelo WhatsApp <a href="https://wa.me/553832515513">(38) 3251-5513</a> · Bocaiuva, MG</div>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#"><b>Estrelas</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg><span>moda feminina</span></a>
+    <nav><a href="#pecas">Peças</a><a href="#como">Como comprar</a><a href="#contato">Contato</a></nav>
+    <a class="wa" id="waTop" href="https://wa.me/553832515513" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="txt">
+    <p class="kicker">Moda feminina em Bocaiuva</p>
+    <h1>A arara da Estrelas, agora <em>no seu celular</em></h1>
+    <p class="lead" id="lead">Vestidos e conjuntos de Lore, Dress To, Lança Perfume, Manie, Bfly e outras marcas que a gente ama. Gostou de alguma? É só chamar no WhatsApp.</p>
+    <div class="ctas">
+      <a class="btn" href="#pecas">Ver as peças</a>
+      <a class="link" id="waHero" href="https://wa.me/553832515513" target="_blank" rel="noopener">Falar com a loja</a>
+    </div>
+    <div class="figs">
+      <div><b id="fPecas">47</b><span>peças no catálogo</span></div>
+      <div><b id="fMarcas">14</b><span>marcas</span></div>
+      <div><b id="fUnicas">0</b><span>peças únicas</span></div>
+    </div>
+  </div>
+  <div class="collage" id="collage"></div>
+</section>
+
+<section class="shop" id="pecas">
+  <div class="wrap">
+    <div class="head">
+      <h2>Todas as <em>peças</em></h2>
+      <p class="count" id="count"></p>
+    </div>
+    <div class="cats" id="cats" role="group" aria-label="Tipo de peça"></div>
+    <div class="tools">
+      <div class="brands" id="brands" role="group" aria-label="Marca"></div>
+      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input id="q" type="search" placeholder="Buscar peça ou marca" aria-label="Buscar peça ou marca"></label>
+      <select id="sort" aria-label="Ordenar">
+        <option value="novo">Novidades</option>
+        <option value="menor">Menor preço</option>
+        <option value="maior">Maior preço</option>
+      </select>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="how" id="como">
+  <div class="wrap">
+    <h2>Como <em>comprar</em></h2>
+    <div class="steps">
+      <div><b>Escolha a peça</b><p>Toque na foto pra ver os tamanhos e as cores que temos.</p></div>
+      <div><b>Chame no WhatsApp</b><p>O botão já abre a conversa com o nome da peça, a marca e o tamanho.</p></div>
+      <div><b>A loja te responde</b><p>A gente confirma se a peça ainda está disponível e combina o resto com você.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer id="contato">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#"><b>Estrelas</b><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/></svg></a>
+      <p>Moda feminina · Bocaiuva, MG</p>
+    </div>
+    <div>
+      <h4>Atendimento</h4>
+      <p><a id="waFoot" href="https://wa.me/553832515513" target="_blank" rel="noopener">WhatsApp (38) 3251-5513</a></p>
+      <p>Atendimento exclusivo via WhatsApp</p>
+    </div>
+    <div>
+      <h4>Catálogo</h4>
+      <p><a href="#pecas">Todas as peças</a></p>
+      <p><a href="#como">Como comprar</a></p>
+    </div>
+    <p class="copy">© <span id="year">2026</span> Estrelas Moda Feminina</p>
+  </div>
+</footer>
+
+<a class="float" id="waFloat" href="https://wa.me/553832515513" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>Falar com a loja</a>
+
+<dialog id="dlg" aria-label="Detalhes da peça" tabindex="-1"></dialog>
+
+<script src="pecas.js"></script>
+<script>
+{
+  const FONE = '553832515513';
+  const P = window.PECAS || [];
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const brl = n => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+  const unica = p => p.detalhes.some(d => /apenas esse/i.test(d));
+  const TIPOS = { Vestido: 'Vestidos', Conjunto: 'Conjuntos', Blusa: 'Blusas', 'Macacão': 'Macacões', 'Calça': 'Calças' };
+  const tipo = p => TIPOS[p.nome.split(' ')[0]] || 'Outros';
+  const wa = msg => `https://wa.me/${FONE}?text=${encodeURIComponent(msg)}`;
+  const ICON = '<svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/></svg>';
+  const state = { tipo: 'Tudo', marca: 'Todas', q: '', sort: 'novo' };
+
+  const marcas = [...new Set(P.map(p => p.marca))];
+  const tipos = ['Tudo', ...Object.values(TIPOS).filter(t => P.some(p => tipo(p) === t))];
+
+  $('year').textContent = new Date().getFullYear();
+  $('fPecas').textContent = P.length;
+  $('fMarcas').textContent = marcas.length;
+  $('fUnicas').textContent = P.filter(unica).length;
+  const geral = wa('Oi! Vi o catálogo online da Estrelas e queria mais informações.');
+  for (const id of ['waTop', 'waHero', 'waFoot', 'waFloat']) $(id).href = geral;
+
+  const hero = [1, 6, 16].map(id => P.find(p => p.id === id)).filter(Boolean);
+  $('collage').innerHTML = hero.map((p, i) => `
+    <a href="#peca-${p.id}"><img src="${esc(p.foto)}" alt="${esc(p.nome)}" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}>
+      <figcaption><i>${esc(p.nome)}</i>${brl(p.preco)}</figcaption></a>`).join('');
+
+  function lista() {
+    const q = state.q.trim().toLowerCase();
+    let r = P.filter(p => (state.tipo === 'Tudo' || tipo(p) === state.tipo)
+      && (state.marca === 'Todas' || p.marca === state.marca)
+      && (!q || (p.nome + ' ' + p.marca + ' ' + p.detalhes.join(' ')).toLowerCase().includes(q)));
+    if (state.sort === 'menor') r = [...r].sort((a, b) => a.preco - b.preco);
+    if (state.sort === 'maior') r = [...r].sort((a, b) => b.preco - a.preco);
+    return r;
+  }
+
+  function filtros() {
+    $('cats').innerHTML = tipos.map(t => `<button type="button" data-t="${esc(t)}" aria-pressed="${t === state.tipo}">${esc(t)}</button>`).join('');
+    const base = P.filter(p => state.tipo === 'Tudo' || tipo(p) === state.tipo);
+    const visiveis = marcas.filter(m => base.some(p => p.marca === m));
+    if (state.marca !== 'Todas' && !visiveis.includes(state.marca)) state.marca = 'Todas';
+    $('brands').innerHTML = [['Todas', base.length], ...visiveis.map(m => [m, base.filter(p => p.marca === m).length])]
+      .map(([m, n]) => `<button type="button" data-m="${esc(m)}" aria-pressed="${m === state.marca}">${esc(m)}<small>${n}</small></button>`).join('');
+  }
+
+  function grade() {
+    const r = lista();
+    $('count').textContent = r.length === 1 ? '1 peça' : `${r.length} peças`;
+    $('grid').innerHTML = r.length ? r.map(p => `
+      <a class="card" href="#peca-${p.id}">
+        <div class="ph"><img src="${esc(p.foto)}" alt="${esc(p.nome)}" loading="lazy" decoding="async">${unica(p) ? '<span class="tag">peça única</span>' : ''}</div>
+        <div class="meta"><div class="br">${esc(p.marca)}</div><h3>${esc(p.nome)}</h3><span class="pr">${brl(p.preco)}</span><span class="sz">${p.tamanhos.map(esc).join(' · ')}</span></div>
+      </a>`).join('') : '<p class="empty"><b>Nenhuma peça por aqui</b>Tenta outra marca ou limpa a busca.</p>';
+    for (const img of $('grid').querySelectorAll('img')) img.complete ? img.classList.add('on') : img.addEventListener('load', () => img.classList.add('on'), { once: true });
+  }
+
+  function render() { filtros(); grade(); }
+
+  $('cats').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.tipo = b.dataset.t; render(); } });
+  $('brands').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.marca = b.dataset.m; render(); } });
+  $('q').addEventListener('input', e => { state.q = e.target.value; grade(); });
+  $('sort').addEventListener('change', e => { state.sort = e.target.value; grade(); });
+
+  const dlg = $('dlg');
+  let tam = null;
+
+  function abrir(p) {
+    tam = p.tamanhos.length === 1 ? p.tamanhos[0] : null;
+    const outras = P.filter(o => o.marca === p.marca && o.id !== p.id).slice(0, 4);
+    dlg.innerHTML = `
+      <button class="x" type="button" id="fechar" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+      <div class="sheet">
+        <div class="pic"><img src="${esc(p.foto)}" alt="${esc(p.nome)}"></div>
+        <div class="info">
+          <p class="br">${esc(p.marca)}</p>
+          <h3>${esc(p.nome)}</h3>
+          <p class="pr">${brl(p.preco)}</p>
+          <p class="ds">${esc(p.descricao)}</p>
+          <ul>${p.detalhes.map(d => `<li>${esc(d)}</li>`).join('')}</ul>
+          <p class="lbl">Tamanho</p>
+          <div class="sizes" id="sizes">${p.tamanhos.map(t => `<button type="button" data-s="${esc(t)}" aria-pressed="${t === tam}">${esc(t)}</button>`).join('')}</div>
+          <a class="btn" id="quero" target="_blank" rel="noopener">${ICON}Quero essa peça</a>
+          <p class="note">Abre o WhatsApp da loja com a peça já escrita na mensagem.</p>
+          <button class="share" type="button" id="share">Mandar essa peça pra alguém</button>
+          ${outras.length ? `<div class="more"><p class="lbl">Mais da ${esc(p.marca)}</p><div class="row">${outras.map(o => `<a href="#peca-${o.id}" aria-label="${esc(o.nome)}"><img src="${esc(o.foto)}" alt="" loading="lazy"></a>`).join('')}</div></div>` : ''}
+        </div>
+      </div>`;
+    const link = () => {
+      const msg = `Oi! Tenho interesse nessa peça que vi no catálogo online da Estrelas:\n• ${p.nome} (${p.marca})\n• ${tam ? 'Tamanho ' + tam : 'Tamanho: ainda vou escolher'}\n• ${brl(p.preco)}`;
+      $('quero').href = wa(msg);
+    };
+    link();
+    $('sizes').addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      tam = b.dataset.s;
+      for (const s of $('sizes').children) s.setAttribute('aria-pressed', s === b);
+      link();
+    });
+    $('fechar').addEventListener('click', fechar);
+    $('share').addEventListener('click', async () => {
+      const url = location.href.split('#')[0] + '#peca-' + p.id;
+      try {
+        if (navigator.share) await navigator.share({ title: p.nome + ' | Estrelas', url });
+        else { await navigator.clipboard.writeText(url); $('share').textContent = 'Link copiado'; }
+      } catch (err) { if (err.name !== 'AbortError') $('share').textContent = url; }
+    });
+    if (!dlg.open) { dlg.showModal(); dlg.focus(); }
+    dlg.scrollTop = 0;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function fechar() {
+    if (dlg.open) dlg.close();
+    if (location.hash.startsWith('#peca-')) history.replaceState(null, '', location.pathname + location.search);
+  }
+  dlg.addEventListener('close', () => { document.body.style.overflow = ''; if (location.hash.startsWith('#peca-')) history.replaceState(null, '', location.pathname + location.search); });
+  dlg.addEventListener('click', e => { if (e.target === dlg) fechar(); });
+
+  function rota() {
+    const m = location.hash.match(/^#peca-(\d+)$/);
+    const p = m && P.find(x => x.id === +m[1]);
+    if (p) abrir(p); else if (dlg.open) dlg.close();
+  }
+  addEventListener('hashchange', rota);
+
+  const fl = $('waFloat');
+  addEventListener('scroll', () => fl.classList.toggle('show', scrollY > innerHeight * .8), { passive: true });
+  const antigo = location.pathname.match(/^\/produto\/(\d+)/);
+  if (antigo) history.replaceState(null, '', '/#peca-' + antigo[1]);
+  render();
+  rota();
+}
+</script>
+</body>
 </html>
